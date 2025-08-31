@@ -1,0 +1,1 @@
+If for some reason you want to contribute, pull requests will be looked at, but not necessarily merged. You might want to create an issue first describing your intended pull request so I can let you know what I think. Please keep lines of code under 100 characters. Further style information may possibly get added here later.
