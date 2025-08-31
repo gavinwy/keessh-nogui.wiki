@@ -1,0 +1,1 @@
+Please make an [issue](https://github.com/gavinwy/keessh-nogui/issues/new) for any bugs found, features requested, or any other feedback or information you want to share.
