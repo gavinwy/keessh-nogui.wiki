@@ -1,1 +1,1 @@
-Please make an [issue](https://github.com/gavinwy/keessh-nogui/issues/new) for any bugs found, features requested, or any other feedback or information you want to share.
+Please make an [issue](https://github.com/gavinwy/keessh-nogui/issues/new) for any bugs found, features requested, or any other feedback or information you want to share. If you have found a bug that you believe has security implications and should be sent privately, you can email <33366876+gavinwy@users.noreply.github.com>.
