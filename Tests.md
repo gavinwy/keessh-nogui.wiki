@@ -4,8 +4,8 @@ The databases in the /tests subdirectory were made for use in automated tests. T
 
 ## test0.kdbx
 
-A bare minimum version 4 database, with no entries. password is `password`. Hashing is AES-KDF with 1 round. Format is KDBXv4. Database made with KeePass 2.59. Its purpose is to test the bare minimum functionality of database reading and decrypting.
+A bare minimum version 4 database, with no entries. Its purpose is to test the bare minimum functionality of database reading and decrypting. Password is `password`. Hashing is AES-KDF with 1 round. Format is KDBXv4. Database made with KeePass 2.59 on Windows 11. 
 
 ## wrong_settings_encoding.kdbx
 
-Contains KeeAgent settings files. All of them have an XML declaration of `ENCODING=UTF-16"` however only `utf-16.settings` is actually UTF-16. The attached files are named by their actual encoding, without regard to the XML declaration. This file's purpose is to test that KeeAgent settings files are being parsed as expected.
+Contains one entry with attached KeeAgent settings files. All of them have an XML declaration of `ENCODING="UTF-16"` however only `utf-16.settings` is actually UTF-16. The attached files are named by their actual encoding, without regard to the XML declaration. This file's purpose is to test that KeeAgent settings files are being parsed as expected. Password is `password`. Hashing is AES-KDF with 1 round. Format is KDBXv4. Database made with KeePassXC 2.7.10 on Windows 11.
